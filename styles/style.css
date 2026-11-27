@@ -14,7 +14,7 @@ body {
 
 .page {
   width: 100%;
-  min-width: 320px;
+  min-width: 1184px;
   max-width: 1600px;
   margin: 0 auto;
   font-family: Arial, sans-serif;
@@ -31,7 +31,6 @@ body {
   max-height: 800px;
   padding: 30px 80px 40px;
   position: relative;
-  box-sizing: border-box;
 }
 
 .nav {
@@ -177,206 +176,211 @@ body {
 
 /* ================= SECÇÃO DE EVENTOS ================= */
 .events {
-  padding: 100px 0 140px;
-  background-color: #ffffff;
-}
-
-.events__container {
-  max-width: 1184px;
-  margin: 0 auto;
-  padding: 0 80px;
+  padding: 100px 0 120px 80px;
   display: flex;
+  align-items: start;
   justify-content: space-between;
-  align-items: center;
-  gap: 40px;
+  box-sizing: border-box;
+  background-color: #f2f2f2;
 }
 
 .events__content {
-  max-width: 532px;
+  flex-basis: 580px;
 }
 
-.events__subtitle {
-  font-size: 16px;
-  line-height: 20px;
-  margin: 0 0 16px;
-  color: #000000;
+.events__heading {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  margin: 0;
 }
 
 .events__title {
   font-size: 44px;
-  line-height: 52px;
   font-weight: 500;
-  margin: 0 0 24px;
-  color: #000000;
+  line-height: 52px;
+  margin: 32px 0 0;
 }
 
-.events__info {
-  margin-bottom: 32px;
+.events__info-section {
+  margin-top: 32px;
 }
 
-.events__info-item {
-  font-size: 16px;
-  line-height: 24px;
-  margin: 0 0 8px;
-  color: #000000;
+.event-info__item {
   display: flex;
   align-items: center;
-  gap: 12px;
+  margin-bottom: 4px;
+  font-weight: 500;
 }
 
-.events__icon {
-  width: 20px;
-  height: 20px;
+.event-info__icon {
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right: 12px;
+  width: 24px;
+  height: 24px;
 }
 
-.events__text {
-  font-size: 16px;
-  line-height: 24px;
-  margin: 0 0 32px;
-  color: #000000;
+.event-info__text {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  margin: 0;
+}
+
+.events__description {
+  margin: 40px 0 60px;
   text-align: justify;
   hyphens: auto;
 }
 
-.events__link {
-  font-size: 16px;
-  line-height: 20px;
+.events__more {
   color: #2f80ed;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-.events__link:hover {
   text-decoration: underline;
 }
 
-.events__illustration {
-  width: 540px;
+.events__more:hover {
+  opacity: 0.8;
 }
 
 .events__cover {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 780px;
+  max-width: 780px;
   position: relative;
-  width: 100%;
 }
 
-.events__room {
-  width: 100%;
-  height: auto;
-  display: block;
+.events__image {
+  max-width: 100%;
 }
 
-.events__person {
+.person {
   position: absolute;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.person_name_feynman {
+  top: -30px;
+  left: 319px;
+}
+
+.person_name_burbidge {
+  top: 96px;
+  right: 125px;
+}
+
+.person_name_cannon {
+  bottom: 18px;
+  right: 216px;
+}
+
+.person_name_mitchell {
+  bottom: 82px;
+  left: 142px;
+}
+
+.person_name_tarter {
+  top: 79px;
+  left: 159px;
+}
+
+.person__image {
+  max-width: 100%;
   border-radius: 50%;
   object-fit: cover;
+  border: 2px solid #2f80ed;
 }
 
-.events__person_feynman {
-  width: 110px;
-  height: 110px;
-  top: -25px;
-  right: 140px;
-  border: 3px solid #2f80ed;
+.person__image_size_l {
+  width: 140px;
 }
 
-.events__person_tarter {
-  width: 70px;
-  height: 70px;
-  top: 30px;
-  left: 35px;
+.person__image_size_m {
+  width: 100px;
 }
 
-.events__person_burbidge {
-  width: 70px;
-  height: 70px;
-  top: 30px;
-  right: 25px;
+.person__image_size_s {
+  width: 80px;
 }
 
-.events__person_mitchell {
-  width: 70px;
-  height: 70px;
-  bottom: 60px;
-  left: 55px;
-}
-
-.events__person_cannon {
-  width: 70px;
-  height: 70px;
-  bottom: 10px;
-  right: 95px;
+.person__caption {
+  text-align: center;
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
 }
 
 /* ================= SECÇÃO SEJA MEMBRO ================= */
 .membership {
-  background-color: #0073fe;
+  padding: 100px 0 140px;
+  background-color: #057bf2;
   color: #ffffff;
-  padding: 100px 80px 140px;
-  text-align: center;
 }
 
 .membership__title {
+  max-width: 574px;
+  margin: 0 auto;
+  text-align: center;
   font-size: 44px;
-  line-height: 52px;
   font-weight: 500;
-  margin: 0 0 80px;
+  line-height: 52px;
 }
 
 .membership__steps {
   list-style-type: none;
   padding: 0;
-  margin: 0 auto;
-  max-width: 1184px;
+  margin: 100px 0 0;
   display: flex;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: center;
+  gap: 40px;
 }
 
-.membership__step {
-  flex: 1;
-  text-align: left;
+.step {
+  flex-basis: 220px;
 }
 
-.membership__step-header {
+.step__title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 12px;
 }
 
-.membership__step-title {
-  font-size: 20px;
-  line-height: 24px;
-  font-weight: 700;
-  margin: 0;
+.step__icon {
+  margin-left: 20px;
 }
 
-.membership__step-icon {
-  width: 16px;
-  height: 16px;
-}
-
-.membership__step-text {
-  font-size: 14px;
-  line-height: 20px;
-  margin: 0;
-  color: #ffffff;
+.step__description {
+  margin: 10px 0 0;
 }
 
 /* ================= RODAPÉ ================= */
 .footer {
+  box-sizing: border-box;
   background-color: #1f1f1f;
   color: #ffffff;
-  padding: 80px 80px 60px;
+  padding: 60px 80px;
+  font-size: 16px;
+  line-height: 20px;
 }
 
-.footer__content {
-  max-width: 1184px;
-  margin: 0 auto;
+.footer__columns {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 80px;
+  margin-bottom: 100px;
+}
+
+.footer__column_content_hours {
+  margin-left: auto;
+}
+
+.footer__column_content_social {
+  margin-left: 80px;
 }
 
 .footer__logo {
@@ -388,36 +392,32 @@ body {
   font-size: 16px;
   line-height: 20px;
   font-weight: 700;
-  margin: 0 0 16px;
+  margin: 0 0 20px;
 }
 
-.footer__text {
-  font-size: 14px;
-  line-height: 20px;
-  margin: 0 0 8px;
-}
-
-.footer__social-list {
+.footer__list {
   list-style-type: none;
   padding: 0;
   margin: 0;
 }
 
-.footer__social-item {
-  margin-bottom: 8px;
+.footer__list-item {
+  margin-bottom: 16px;
 }
 
-.footer__social-link {
+.footer__list-item:last-child {
+  margin-bottom: 0;
+}
+
+.footer__column-link {
   color: #ffffff;
   text-decoration: none;
-  font-size: 14px;
-  line-height: 20px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
-.footer__social-link:hover {
+.footer__column-link:hover {
   text-decoration: underline;
 }
 
@@ -427,11 +427,9 @@ body {
 }
 
 .footer__copyright {
-  max-width: 1184px;
-  margin: 0 auto;
-  font-size: 14px;
+  margin: 0;
+  font-size: 16px;
   line-height: 20px;
-  color: #838383;
 }
 
 /* ================= AJUSTES MOBILE ================= */
@@ -529,10 +527,8 @@ body {
     padding: 60px 16px 80px;
   }
 
-  .events__container {
-    flex-direction: column;
-    padding: 0;
-    gap: 40px;
+  .events__cover {
+    max-width: 100%;
   }
 
   .events__content {
@@ -542,10 +538,6 @@ body {
   .events__title {
     font-size: 28px;
     line-height: 36px;
-  }
-
-  .events__illustration {
-    width: 100%;
   }
 
   .membership {
